@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0781-rabbits-in-forest](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1323-maximum-69-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1512-number-of-good-pairs) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0649-dota2-senate) |
 | [0781-rabbits-in-forest](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0781-rabbits-in-forest) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1323-maximum-69-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1710-maximum-units-on-a-truck) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 ## Tree
