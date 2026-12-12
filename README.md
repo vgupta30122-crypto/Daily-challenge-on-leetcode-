@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1512-number-of-good-pairs) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3360-stone-removal-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3870-count-commas-in-range](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3870-count-commas-in-range) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1710-maximum-units-on-a-truck) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Tree
 |  |
 | ------- |
