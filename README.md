@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0658-find-k-closest-elements) |
 | [1046-last-stone-weight](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1046-last-stone-weight) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1710-maximum-units-on-a-truck) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Matrix
 |  |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3360-stone-removal-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3360-stone-removal-game) |
 ## Hash Table
@@ -259,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1814-count-nice-pairs-in-an-array](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -299,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1710-maximum-units-on-a-truck) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Tree
 |  |
