@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0231-power-of-two) |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0509-fibonacci-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -528,4 +529,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0944-delete-columns-to-make-sorted) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
