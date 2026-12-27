@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3870-count-commas-in-range](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3360-stone-removal-game](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/1657-determine-if-two-strings-are-close) |
 | [2182-construct-string-with-repeat-limit](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2182-construct-string-with-repeat-limit) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3894-traffic-signal-color](https://github.com/vgupta30122-crypto/Daily-challenge-on-leetcode-/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
