@@ -4,7 +4,7 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        // bool flag = true;
+          // bool flag = true;
         // if(i==j){
         //     return true;
         // }
@@ -25,5 +25,6 @@ public:
         
     }
     return low;
+    
     }
 };
